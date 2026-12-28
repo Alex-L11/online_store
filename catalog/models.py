@@ -19,7 +19,7 @@ class Product(models.Model):
         verbose_name='Фото',
         help_text='Загрузите фото продукта',
     )
-    category = models.ForeignKey(
+    category = models.ForeignKey('Category',
         on_delete=models.SET_NULL,
         verbose_name='Категория',
         help_text='Введите категорию продукта',
