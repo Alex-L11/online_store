@@ -59,3 +59,10 @@ class Category(models.Model):
         blank=True,
         null=True
     )
+
+    class Meta:
+        verbose_name = 'Категория'
+        verbose_name_plural = 'Категории'
+
+    def __str__(self):
+        return self.name
