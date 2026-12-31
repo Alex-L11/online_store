@@ -13,6 +13,3 @@ def contacts(request):
         message = request.POST.get('message')
         return HttpResponse(f'{name}, ваше сообщение отправлено')
     return render(request, 'catalog/contacts.html')
-
-
-
